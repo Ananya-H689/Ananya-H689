@@ -37,9 +37,7 @@ Computer Science student (BE Honours, CGPA 9.36, 2027 batch) at MITE, Moodabidri
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white) ![DSA](https://img.shields.io/badge/DSA-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
 
-## 📊 GitHub Stats
-
-![Stats](https://github-readme-stats.shion.dev/api?username=Ananya-H689&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+## 📊 GitHub Streak
 
 ![Streak](https://streak-stats.demolab.com/?user=Ananya-H689&theme=dark&hide_border=false)
 
