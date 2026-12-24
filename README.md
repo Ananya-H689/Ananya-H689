@@ -11,7 +11,7 @@ Computer Science student (BE Honours, CGPA 9.36, 2027 batch) at MITE, Moodabidri
 
 | Project | What it does | Result |
 |---|---|---|
-| **[AQUA-STRAT](https://github.com/Ananya-H689/Aqua-Strat)** ([live](https://aqua-strat-marine-plastic.vercel.app)) | Detects marine plastic, forecasts hotspots and plans cleanups (team of 4, lead) | YOLOv8m mAP@50 0.750, LSTM R² 0.744, daily automated forecasts |
+| **[AQUA-STRAT](https://github.com/Ananya-H689/Aqua-Strat)** ([live](https://aqua-strat-marine-plastic.vercel.app)) | Detects marine plastic, forecasts hotspots and plans cleanups (team of 4, lead) | YOLOv8m validation mAP@50 0.750, LSTM R² 0.744 on simulated density, daily automated forecasts |
 | **[CabinMind AI](https://github.com/Ananya-H689/Innovent-Cabinmind-AI)** ([live](https://cabinmindaiapp.vercel.app)) | Monitors passenger wellbeing in aircraft cabins (team of 5, lead) | 90.3% accuracy on held-out synthetic data |
 | **[AI Task Board](https://github.com/Ananya-H689/AI-Task-Board-Project)** ([live](https://ai-task-board-project.vercel.app)) | Turns meeting transcripts into tasks with owners and deadlines | Rule-based NLP pipeline |
 
