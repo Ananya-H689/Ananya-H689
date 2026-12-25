@@ -2,7 +2,7 @@
 
 Computer Science student (BE Honours, CGPA 9.36, 2027 batch) at MITE, Moodabidri, aiming to become an **AI/ML engineer**.
 
-- 📄 Paper on AQUA-STRAT accepted at **ICIDA 2026 (Springer LNNS)**
+- 📄 Paper on AQUA-STRAT accepted and presented at **ICIDA 2026 (Springer LNNS)**
 - 🏆 **Top 500 of 43,000+ teams**, Eureka 2025, E-Cell IIT Bombay
 - 🚀 **Round 2 of InnoVent-27** (7,000+ teams), Tata Technologies, as team lead
 - 🌱 Now practising Python and DSA: [Leetcode-python](https://github.com/Ananya-H689/Leetcode-python)
